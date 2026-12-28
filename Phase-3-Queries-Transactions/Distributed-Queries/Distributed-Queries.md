@@ -160,4 +160,4 @@ flowchart TD
 
 Distributed queries provide a way to retrieve and combine hospital information from multiple database locations.
 
-They support centralized reporting and information sharing across the Distributed Hospital Management System.
+They support centralized reporting and information sharing across the Distributed Hospital Management System. 
