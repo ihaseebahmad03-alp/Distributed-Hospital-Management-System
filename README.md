@@ -1,63 +1,84 @@
-# Distributed Hospital Management System
+Distributed Hospital Management System
 
-## Advanced Database Management Systems (ADBMS)
+Project Overview
 
-### Project Overview
-The Distributed Hospital Management System is a database project designed to manage hospital operations using distributed database concepts. It aims to support efficient data management, sharing, consistency, security, and recovery across multiple hospital locations or departments.
+A Distributed Hospital Management System designed to manage hospital operations across three branches:
 
-## Project Objectives
-- Design a distributed hospital database.
-- Implement database fragmentation and replication.
-- Execute distributed queries.
-- Manage distributed transactions.
-- Maintain database synchronization.
-- Implement database security.
-- Handle database failures and recovery.
+1. Main Hospital
+2. North Branch Hospital
+3. South Branch Hospital
 
-## Main Modules
-1. Patient Management
-2. Doctor Management
-3. Appointment Management
-4. Department Management
-5. Medical Records Management
-6. Billing Management
-7. Hospital Branch Management
+Technologies
 
-## Distributed Database Features
+- Oracle SQL (planned implementation)
+- Relational Database Management
+- Distributed Database Concepts
+- GitHub for project documentation and version control
+
+Main Features
+
+- Patient Management
+- Doctor Management
+- Appointment Management
+- Medical Records
+- Billing Management
+- Role-Based Database Security
+- Database Backup and Recovery
+
+Distributed Database Concepts
+
+- Horizontal Fragmentation
+- Data Replication
+- Distributed Query Processing
+- Distributed Transaction Management
+- Two-Phase Commit
+
+Repository Structure
+
+Phase 1: Problem Definition and Feasibility
+
+Problem definition and feasibility analysis.
+
+Phase 2: Database Design and Architecture
+
+Database architecture, ER design, fragmentation, and replication design.
+
+Phase 3: Distributed Queries and Transactions
+
+Distributed queries, transaction management, and synchronization.
+
+Phase 4: Security and Recovery
+
+Database security, failure handling, and recovery.
+
+Phase 5: Testing and Results
+
+Test cases, performance evaluation, screenshots, and results summary.
+
+Implementation
+
+SQL scripts for:
+
+- Database schema
+- Sample data
+- Management queries
 - Fragmentation
+- Distributed queries
 - Replication
-- Distributed Queries
-- Distributed Transactions
-- Synchronization
+- Transaction management
 - Security
-- Failure Handling and Recovery
+- Backup and recovery
+- Two-Phase Commit
+- Testing and verification
 
-## Project Development Phases
+Final Report
 
-### Phase 1: Problem Definition and Feasibility Analysis
-Identify the problem, objectives, scope, and feasibility of the proposed system.
+Complete project documentation.
 
-### Phase 2: Distributed Database Design and Architecture
-Design the database architecture, ER diagram, fragmentation strategy, and replication strategy.
+Project Status
 
-### Phase 3: Distributed Queries and Transaction Management
-Implement distributed queries, transaction processing, and synchronization.
+Documentation and initial SQL scripts have been prepared. Actual database execution, physical distribution, and practical testing are pending.
 
-### Phase 4: Database Security, Failure Handling, and Recovery
-Implement database access control, failure handling, and recovery mechanisms.
+Developed For
 
-### Phase 5: System Testing, Performance Evaluation, and Results
-Perform system testing, evaluate performance, and document results.
-
-## Project Deliverables
-- Design diagrams
-- Database scripts
-- Implementation screenshots
-- Test cases and results
-- Final project report
-
-## Project Status
-Development in Progress.
-
-## Course
-Advanced Database Management Systems (ADBMS)
+Advanced Database Management System (ADBMS) Project
